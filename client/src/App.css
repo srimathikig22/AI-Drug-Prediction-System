@@ -1,0 +1,225 @@
+/* ================= GLOBAL ================= */
+body{
+  margin:0;
+  font-family: "Segoe UI", sans-serif;
+  background:#f1f5f9;
+}
+
+/* ================= LAYOUT ================= */
+.app-container{
+  display:flex;
+  min-height:100vh;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar{
+  width:220px;
+  background:#0f172a;
+  color:white;
+  padding:20px;
+}
+
+.sidebar h2{
+  margin-bottom:20px;
+}
+
+.sidebar button{
+  width:100%;
+  padding:12px;
+  margin-bottom:10px;
+  border:none;
+  background:#1e293b;
+  color:white;
+  border-radius:8px;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.sidebar button:hover{
+  background:#334155;
+}
+
+/* ================= MAIN ================= */
+.main-content{
+  flex:1;
+  padding:30px;
+}
+
+/* ================= CARD ================= */
+.card{
+  background:white;
+  padding:20px;
+  border-radius:14px;
+  margin-bottom:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.06);
+}
+
+/* ================= ADMIN HEADER ================= */
+.admin-header{
+  background:#0f172a;
+  color:white;
+  padding:20px;
+  border-radius:14px;
+  margin-bottom:25px;
+}
+
+.admin-tabs{
+  margin-top:10px;
+}
+
+.admin-tabs button{
+  margin-right:10px;
+  padding:10px 16px;
+  background:#38bdf8;
+  border:none;
+  border-radius:8px;
+  color:white;
+  font-weight:600;
+  cursor:pointer;
+}
+
+.admin-tabs button:hover{
+  background:#0ea5e9;
+}
+
+/* ================= DASHBOARD STATS ================= */
+.stats-grid{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+  margin-bottom:25px;
+}
+
+.stat-card{
+  background:white;
+  padding:30px;
+  border-radius:16px;
+  min-width:200px;
+  text-align:center;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.stat-card h4{
+  margin:0;
+  color:#64748b;
+}
+
+.stat-card h1{
+  margin-top:10px;
+  font-size:32px;
+  color:#0ea5e9;
+}
+
+/* ================= CHART CARD ================= */
+.chart-card{
+  background:white;
+  padding:25px;
+  border-radius:16px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.06);
+}
+
+/* ================= ADMIN CARDS ================= */
+.admin-grid{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.admin-card{
+  background:white;
+  padding:20px;
+  border-radius:14px;
+  min-width:220px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.06);
+}
+
+/* ================= TABLE ================= */
+.admin-table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+.admin-table th{
+  background:#0ea5e9;
+  color:white;
+  padding:12px;
+}
+
+.admin-table td{
+  padding:12px;
+  border-bottom:1px solid #e5e7eb;
+}
+
+/* ================= APPROVAL ================= */
+.card-wrap{
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+}
+
+.approve-btn{
+  background:#16a34a;
+  color:white;
+  padding:8px 14px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.approve-btn:hover{
+  background:#15803d;
+}
+
+.approved{
+  color:#16a34a;
+  font-weight:bold;
+}
+
+/* ================= MINI CARD ================= */
+.mini-card{
+  background:#f1f5f9;
+  padding:10px;
+  border-radius:8px;
+  margin:6px 0;
+}
+
+/* ===== ULTRA ADMIN ===== */
+.ultra-grid{
+  display:flex;
+  gap:25px;
+  flex-wrap:wrap;
+  margin-bottom:25px;
+}
+
+.ultra-card{
+  background:white;
+  padding:30px;
+  border-radius:16px;
+  width:220px;
+  text-align:center;
+  box-shadow:0 12px 30px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+
+.ultra-card:hover{
+  transform:translateY(-6px);
+}
+
+.ultra-card .icon{
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+.delete-btn{
+  background:#ef4444;
+  color:white;
+  border:none;
+  padding:6px 12px;
+  border-radius:6px;
+  margin-left:10px;
+  cursor:pointer;
+}
+
+.delete-btn:hover{
+  background:#dc2626;
+}

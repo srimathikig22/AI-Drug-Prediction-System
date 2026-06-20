@@ -1,0 +1,236 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+}
+
+.app-container {
+  display: flex;
+}
+
+.sidebar {
+  width: 220px;
+  background: #0f172a;
+  min-height: 100vh;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  color: #38bdf8;
+  text-align: center;
+}
+
+.sidebar button {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  background: #1e293b;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.sidebar button:hover {
+  background: #38bdf8;
+  color: black;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+input, select, button {
+  padding: 10px;
+  margin: 5px;
+}
+
+select {
+  background-color: #0f172a;
+  color: white;
+  border: 1px solid #38bdf8;
+  border-radius: 6px;
+  padding: 10px;
+  min-width: 250px;
+}
+
+select option {
+  background-color: #0f172a;
+  color: white;
+}
+
+button {
+  background-color: #38bdf8;
+  color: black;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #0ea5e9;
+}
+
+/* ===== BIOTECH / MEDICAL AUTH THEME ===== */
+
+.bio-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0f2fe, #ecfeff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bio-card {
+  width: 380px;
+  background: white;
+  padding: 35px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 150, 136, 0.2);
+  border-top: 6px solid #0d9488;
+}
+
+.bio-logo {
+  text-align: center;
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.bio-title {
+  text-align: center;
+  color: #0f766e;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.bio-subtitle {
+  text-align: center;
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.bio-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #99f6e4;
+  background: #f0fdfa;
+  outline: none;
+  font-size: 14px;
+}
+
+.bio-card input:focus {
+  border-color: #0d9488;
+  box-shadow: 0 0 0 2px rgba(13, 148, 136, 0.2);
+}
+
+.bio-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #0d9488, #22c55e);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.bio-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(34, 197, 94, 0.3);
+}
+
+.bio-link {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+  color: #475569;
+  cursor: pointer;
+}
+
+.bio-link span {
+  color: #0d9488;
+  font-weight: bold;
+}
+
+.bio-link span:hover {
+  text-decoration: underline;
+}
+
+/* ===== HISTORY PAGE STYLES ===== */
+
+.history-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.history-card {
+  background: white;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 8px 20px rgba(0, 150, 136, 0.15);
+  border-left: 6px solid #0d9488;
+}
+
+.history-title {
+  font-weight: bold;
+  color: #0f766e;
+  margin-bottom: 5px;
+}
+
+.history-date {
+  font-size: 12px;
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  color: white;
+}
+
+.status-good {
+  background: #22c55e;
+}
+
+.status-moderate {
+  background: #eab308;
+}
+
+.status-poor {
+  background: #ef4444;
+}
+
+.score-bar-container {
+  background: #e5e7eb;
+  border-radius: 10px;
+  height: 10px;
+  margin: 8px 0 12px 0;
+  overflow: hidden;
+}
+
+.score-bar {
+  height: 100%;
+  border-radius: 10px;
+}

@@ -1,0 +1,89 @@
+AI Drug Discovery System - Installation Manual
+==============================================
+
+System Requirements:
+- Node.js (v18 or above)
+- Python (3.10 or above)
+- MongoDB Community Server
+- VS Code (Recommended)
+
+Step 1: Install Node Packages
+-----------------------------
+Open CMD in:
+D:\GAC-COLLEGE\drug-discovery-ai\client
+Run:
+npm install
+
+Then:
+cd ..\server
+npm install
+
+Step 2: Install Python Packages
+-------------------------------
+Open CMD in:
+D:\GAC-COLLEGE\drug-discovery-ai\ai_service
+Run:
+python -m pip install torch numpy flask pandas networkx
+
+Step 3: Start MongoDB
+---------------------
+Start MongoDB service (from Windows Services or MongoDB Compass).
+
+Step 4: Start Backend
+---------------------
+Open CMD:
+D:\GAC-COLLEGE\drug-discovery-ai\server
+Run:
+node server.js
+
+Expected:
+Backend running on http://localhost:5000
+MongoDB Connected
+
+Step 5: Start AI Service
+------------------------
+Open CMD:
+D:\GAC-COLLEGE\drug-discovery-ai\ai_service
+Run:
+python app.py
+
+Expected:
+Running on http://127.0.0.1:8000
+
+Step 6: Start Frontend
+----------------------
+Open CMD:
+D:\GAC-COLLEGE\drug-discovery-ai\client
+Run:
+npm run dev
+
+Open browser:
+http://localhost:5173
+
+How to Use:
+-----------
+1. Register new account
+2. Login
+3. Upload molecule CSV files
+4. Predict drug candidate
+5. View graph, dashboard, history
+
+Admin Access:
+-------------
+1. Login
+2. Go to Dashboard
+3. Click "Make Me Admin"
+4. Logout & Login again
+5. Admin Panel will appear
+
+If Copied to Another Computer:
+------------------------------
+Install Node.js, Python, MongoDB and repeat the above steps.
+
+Troubleshooting:
+----------------
+- If port busy: close old CMD windows
+- If MongoDB not connecting: start MongoDB service
+- If Python error: run python --version
+
+Installation Complete.
