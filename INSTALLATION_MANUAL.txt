@@ -10,7 +10,7 @@ System Requirements:
 Step 1: Install Node Packages
 -----------------------------
 Open CMD in:
-D:\GAC-COLLEGE\drug-discovery-ai\client
+D:\GAC-COLLEGE\AI-Drug-Prediction-System\client
 Run:
 npm install
 
@@ -21,7 +21,7 @@ npm install
 Step 2: Install Python Packages
 -------------------------------
 Open CMD in:
-D:\GAC-COLLEGE\drug-discovery-ai\ai_service
+D:\GAC-COLLEGE\AI-Drug-Prediction-System\ai_service
 Run:
 python -m pip install torch numpy flask pandas networkx
 
@@ -32,7 +32,7 @@ Start MongoDB service (from Windows Services or MongoDB Compass).
 Step 4: Start Backend
 ---------------------
 Open CMD:
-D:\GAC-COLLEGE\drug-discovery-ai\server
+D:\GAC-COLLEGE\AI-Drug-Prediction-System\server
 Run:
 node server.js
 
@@ -43,7 +43,7 @@ MongoDB Connected
 Step 5: Start AI Service
 ------------------------
 Open CMD:
-D:\GAC-COLLEGE\drug-discovery-ai\ai_service
+D:\GAC-COLLEGE\AI-Drug-Prediction-System\ai_service
 Run:
 python app.py
 
@@ -53,7 +53,7 @@ Running on http://127.0.0.1:8000
 Step 6: Start Frontend
 ----------------------
 Open CMD:
-D:\GAC-COLLEGE\drug-discovery-ai\client
+D:\GAC-COLLEGE\AI-Drug-Prediction-System\client
 Run:
 npm run dev
 
@@ -75,10 +75,6 @@ Admin Access:
 3. Click "Make Me Admin"
 4. Logout & Login again
 5. Admin Panel will appear
-
-If Copied to Another Computer:
-------------------------------
-Install Node.js, Python, MongoDB and repeat the above steps.
 
 Troubleshooting:
 ----------------
